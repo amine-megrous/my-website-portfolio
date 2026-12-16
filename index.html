@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Amine Megrous</title>
-    <!--font awesome-->
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -12,99 +12,147 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <!--Style-->
+    <!-- Style -->
     <link rel="stylesheet" href="style.css" />
-    <!--favicon-->
-    <link  rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
   </head>
-  <body>
-    <!--Header start-->
+  <body class="no-scroll">
+    <!-- Intro Loader Start -->
+    <div id="intro-loader" aria-hidden="true">
+      <div class="intro-text">
+        <span id="intro-name"></span><span class="intro-dot">.</span>
+      </div>
+    </div>
+    <!-- Intro Loader End -->
+
+    <!-- Header start -->
     <header id="home">
       <div class="navbar">
         <nav>
-          <a href="#home" id="logo">Mohamed Amine Megrous</a>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+          <a href="#home" id="logo">
+            <span data-i18n="logo">Mohamed Amine Megrous</span><span class="text-primary">.</span>
+          </a>
+          <div class="nav-links-wrapper">
+            <ul>
+              <li><a href="#home" data-i18n="nav_home">Home</a></li>
+              <li><a href="#about" data-i18n="nav_about">About</a></li>
+              <li><a href="#services" data-i18n="nav_services">Services</a></li>
+              <li><a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+              <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <button
+              type="button"
+              id="lang-toggle"
+              class="lang-btn"
+              aria-label="Switch language"
+            >
+              <i class="fa-solid fa-globe"></i>
+              <span data-i18n="lang_btn_text">العربية</span>
+            </button>
+          </div>
         </nav>
       </div>
+
       <div class="header-content">
         <div class="content-text">
-          <p><span class="text-primary">Hi There, I'm</span></p>
-          <h1>Mohamed Amine Megrous</h1>
-          <p class="title">Frontend web developer</p>
+          <p><span class="text-primary" data-i18n="hero_greeting">Hi There, I'm</span></p>
+          <h1 data-i18n="hero_name">Mohamed Amine Megrous</h1>
+          <p class="title" data-i18n="hero_title">Frontend Web Developer</p>
           <div class="social">
             <a
               target="_blank"
+              rel="noopener noreferrer"
               href="https://www.facebook.com/share/18FXmaEqx4/"
+              aria-label="Facebook"
             >
               <i class="fa-brands fa-facebook"></i>
             </a>
-            <a target="_blank" href="https://www.instagram.com/amine.megrous/">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.instagram.com/amine.megrous/"
+              aria-label="Instagram"
+            >
               <i class="fa-brands fa-instagram"></i>
             </a>
-            <a target="_blank" href="https://www.linkedin.com/in/amine-megrous/">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.linkedin.com/in/amine-megrous/"
+              aria-label="LinkedIn"
+            >
               <i class="fa-brands fa-linkedin"></i>
             </a>
-            <a target="_blank" href="https://github.com/amine-megrous">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://github.com/amine-megrous"
+              aria-label="GitHub"
+            >
               <i class="fa-brands fa-github"></i>
             </a>
-            <a target="_blank" href="#">
+            <a href="#home" aria-label="Twitter">
               <i class="fa-brands fa-twitter"></i>
             </a>
           </div>
-          <a href="#about" class="btn-primary"
-            >About Me
+          <a href="#about" class="btn-primary">
+            <span data-i18n="hero_btn">About Me</span>
             <i class="fa-solid fa-circle-arrow-down"></i>
           </a>
         </div>
         <img src="img/logo1.png" alt="Mohamed Amine Megrous" />
       </div>
     </header>
-    <!--Header end-->
+    <!-- Header end -->
+
     <main>
-      <!--about start-->
+      <!-- About start -->
       <section id="about">
         <div class="container">
-          <h2>About Me</h2>
+          <h2 data-i18n="about_heading">About Me</h2>
           <hr />
           <div class="about-content">
             <div class="col-1">
               <h3>
-                I'm <span class="text-primary"> Mohamed Amine Megrous,</span>a
-                web developer
+                <span data-i18n="about_intro_1">I'm</span>
+                <span class="text-primary" data-i18n="about_intro_name">Mohamed Amine Megrous,</span>
+                <span data-i18n="about_intro_2">a web developer</span>
               </h3>
-              <p>
-                I'm a web designer and developer focused on creating responsive websites for businesses. 
-                I help brands build an online presence with clear layouts, visuals, and user-friendly pages. 
+              <p data-i18n="about_p1">
+                I'm a web designer and developer focused on creating responsive websites for businesses.
+                I help brands build an online presence with clear layouts, visuals, and user-friendly pages.
                 I enjoy turning ideas into websites that showcase services, connect with customers, and support growth.
               </p>
-              <p>
+              <p data-i18n="about_p2">
                 I enjoy building websites from idea to design, balancing style with functionality.
                 My goal is to present services, reflect each client's brand, and work smoothly across devices.
                 I focus on details and a great experience for every visitor.
               </p>
             </div>
             <div class="col-2">
-              <p><b>Age:</b> 22</p>
-              <p><b>Email:</b> aminemegrous02@gmail.com</p>
-              <p><b>Place:</b> chlef - Algeria</p>
+              <p><b data-i18n="about_age_label">Age:</b> 22</p>
+              <p>
+                <b data-i18n="about_email_label">Email:</b>
+                <span dir="ltr">aminemegrous02@gmail.com</span>
+              </p>
+              <p>
+                <b data-i18n="about_place_label">Place:</b>
+                <span data-i18n="about_place_val">Chlef - Algeria</span>
+              </p>
             </div>
           </div>
         </div>
       </section>
-      <!--about end-->
+      <!-- About end -->
 
-      <!--skills start-->
+      <!-- Skills start -->
       <section id="skills">
         <div class="container">
           <h2>
             <i class="fa-solid fa-laptop-code"></i>
-            Skills &amp;<span class="text-primary"> Abilities</span>
+            <span data-i18n="skills_title_1">Skills &amp;</span>
+            <span class="text-primary" data-i18n="skills_title_2">Abilities</span>
           </h2>
           <hr />
           <div class="skills-content">
@@ -118,185 +166,445 @@
                 <p>CSS 3</p>
               </div>
               <div class="item">
-                <img src="img/js.png" alt="JS" />
+                <img src="img/js.png" alt="JavaScript" />
                 <p>JavaScript</p>
               </div>
               <div class="item">
-                <img src="img/python.png" alt="python" />
+                <img src="img/python.png" alt="Python" />
                 <p>Python</p>
               </div>
               <div class="item">
-                <img src="img/github.png" alt="github" />
-                <p>Github</p>
+                <img src="img/github.png" alt="GitHub" />
+                <p>GitHub</p>
               </div>
               <div class="item">
-                <img src="img/c++.png" alt="c++" />
+                <img src="img/c++.png" alt="C++" />
                 <p>C++</p>
               </div>
               <div class="item">
-                <img src="img/sql.png" alt="Sql" />
+                <img src="img/sql.png" alt="SQL" />
                 <p>SQL</p>
               </div>
               <div class="item">
-                <img src="img/php.png" alt="php" />
+                <img src="img/php.png" alt="PHP" />
                 <p>PHP</p>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <!--skills end-->
-      <!--services start-->
+      <!-- Skills end -->
+
+      <!-- Services start -->
       <section id="services">
         <div class="container">
           <div class="heading">
             <img
               src="img/computer-laptop-icon-removebg-preview.png"
-              alt="services"
+              alt="Services"
             />
-            <h2>My <span class="text-primary">Services</span></h2>
+            <h2>
+              <span data-i18n="services_title_1">My</span>
+              <span class="text-primary" data-i18n="services_title_2">Services</span>
+            </h2>
           </div>
 
           <div class="row">
             <div class="item">
-              <img src="img/laptop.png" alt="web developement" />
-              <h3>Web developement</h3>
-              <p>I can build a website by using HTML, CSS, and JavaScript</p>
+              <img src="img/laptop.png" alt="Web Development" />
+              <h3 data-i18n="srv1_title">Web Development</h3>
+              <p data-i18n="srv1_desc">
+                I can build a website by using HTML, CSS, and JavaScript.
+              </p>
             </div>
             <div class="item">
-              <img src="img/responsive_design.png" alt="responsive design" />
-              <h3>Responsive Design</h3>
-              <p>
+              <img src="img/responsive_design.png" alt="Responsive Design" />
+              <h3 data-i18n="srv2_title">Responsive Design</h3>
+              <p data-i18n="srv2_desc">
                 Your website will be 100% responsive for all devices: Tablets
-                ans Smart phones.
+                and Smartphones.
               </p>
             </div>
             <div class="item">
-              <img src="img/creative_design.png" alt="creative" />
-              <h3>Creative Design</h3>
-              <p>
-                I can edit your current website by adding a new content to make
-                it much better.
+              <img src="img/creative_design.png" alt="Creative Design" />
+              <h3 data-i18n="srv3_title">Creative Design</h3>
+              <p data-i18n="srv3_desc">
+                I can edit your current website by adding new content to make it
+                much better.
               </p>
             </div>
             <div class="item">
-              <img src="img/web_idea.png" alt="idea" />
-              <h3>Web Ideas</h3>
-              <p>
-                I could turn your ideas into a real projects with high quality.
+              <img src="img/web_idea.png" alt="Web Ideas" />
+              <h3 data-i18n="srv4_title">Web Ideas</h3>
+              <p data-i18n="srv4_desc">
+                I can turn your ideas into real projects with high quality.
               </p>
             </div>
             <div class="item">
-              <img src="img/retouch.png" alt="retouch" />
-              <h3>Retouch</h3>
-              <p>
-                I can help you by redesign your curent website to looks much
+              <img src="img/retouch.png" alt="Retouch" />
+              <h3 data-i18n="srv5_title">Retouch</h3>
+              <p data-i18n="srv5_desc">
+                I can help you by redesigning your current website to look much
                 better.
               </p>
             </div>
             <div class="item">
               <img src="img/support.png" alt="Support" />
-              <h3>Support</h3>
-              <p>
-                Support is available if you wanna make any changes for your
-                website after dilivering it.
+              <h3 data-i18n="srv6_title">Support</h3>
+              <p data-i18n="srv6_desc">
+                Support is available if you want to make any changes to your
+                website after delivering it.
               </p>
             </div>
           </div>
         </div>
       </section>
+      <!-- Services end -->
 
-      <!--services end-->
-      <!--portfolio start-->
+      <!-- Portfolio start -->
       <section id="portfolio">
         <div class="container">
           <h2>
             <i class="fa-solid fa-laptop-code"></i>
-            My <span class="text-primary">Portfolio</span>
+            <span data-i18n="portfolio_title_1">My</span>
+            <span class="text-primary" data-i18n="portfolio_title_2">Portfolio</span>
           </h2>
           <hr />
           <div class="row">
             <!-- portfolio 1 -->
             <div class="item">
-              <img src="img/lazina.JPG" alt="Lazina Store " />
+              <img src="img/lazina.JPG" alt="Lazina Dz Store" />
               <div class="item-content">
-                <h3>Lazina Dz Store</h3>
+                <h3 data-i18n="port1_title">Lazina Dz Store</h3>
                 <a
-                  href="https://lazina-dz.vercel.app/fr" target="_blank">Visit Website</a>
+                  href="https://lazina-dz.vercel.app/fr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="visit_website"
+                  >Visit Website</a
+                >
               </div>
             </div>
-             <!-- portfolio 2 -->
+            <!-- portfolio 2 -->
             <div class="item">
-              <img src="img/avatar.JPG" alt="Avatar " />
+              <img src="img/avatar.JPG" alt="Avatar Landing Page" />
               <div class="item-content">
-                <h3>Avatar Landing Page</h3>
+                <h3 data-i18n="port2_title">Avatar Landing Page</h3>
                 <a
-                  href="https://amine-megrous.github.io/avatar-landing-page/" target="_blank">Visit Website</a>
+                  href="https://amine-megrous.github.io/avatar-landing-page/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="visit_website"
+                  >Visit Website</a
+                >
               </div>
             </div>
-             <!-- portfolio 3 -->
+            <!-- portfolio 3 -->
             <div class="item">
-              <img src="img/adidas.JPG" alt="Adidas landing page " />
+              <img src="img/adidas.JPG" alt="Adidas Running Shoes" />
               <div class="item-content">
-                <h3>Adidas Runing Shoes</h3>
+                <h3 data-i18n="port3_title">Adidas Running Shoes</h3>
                 <a
-                  href="https://amine-megrous.github.io/ADIDAS-landing-page/" target="_blank">Visit Website</a>
+                  href="https://amine-megrous.github.io/ADIDAS-landing-page/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="visit_website"
+                  >Visit Website</a
+                >
               </div>
             </div>
-             <!-- portfolio 4 -->
+            <!-- portfolio 4 -->
             <div class="item">
-              <img src="img/dashboard.JPG" alt="Dashboard " />
+              <img src="img/dashboard.JPG" alt="Responsive Dashboard" />
               <div class="item-content">
-                <h3>Responsive Dashboard</h3>
+                <h3 data-i18n="port4_title">Responsive Dashboard</h3>
                 <a
-                  href="https://amine-megrous.github.io/Responsive-Dashboard/" target="_blank">Visit Website</a>
+                  href="https://amine-megrous.github.io/Responsive-Dashboard/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="visit_website"
+                  >Visit Website</a
+                >
               </div>
             </div>
-             <!-- portfolio 5 -->
+            <!-- portfolio 5 -->
             <div class="item">
-              <img src="img/pepsi.JPG" alt="Pepsi " />
+              <img src="img/pepsi.JPG" alt="PEPSI Landing Page" />
               <div class="item-content">
-                <h3>PEPSI Landing Page</h3>
+                <h3 data-i18n="port5_title">PEPSI Landing Page</h3>
                 <a
-                  href="https://amine-megrous.github.io/PEPSI-landing-page/" target="_blank">Visit Website</a>
+                  href="https://amine-megrous.github.io/PEPSI-landing-page/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="visit_website"
+                  >Visit Website</a
+                >
               </div>
             </div>
-             <!-- portfolio 6 -->
+            <!-- portfolio 6 -->
             <div class="item">
-              <img src="img/alimentation.JPG" alt="Alimentation Manage " />
+              <img src="img/alimentation.JPG" alt="Alimentation Manage" />
               <div class="item-content">
-                <h3>Alimentation Manage</h3>
-                <a
-                  href="#" target="_blank">Coming Soon</a>
+                <h3 data-i18n="port6_title">Alimentation Manage</h3>
+                <a href="#portfolio" class="coming-soon" data-i18n="coming_soon"
+                  >Coming Soon</a
+                >
               </div>
             </div>
           </div>
         </div>
       </section>
-      <!--portfolio end-->
-      <!--contact start-->
+      <!-- Portfolio end -->
+
+      <!-- Contact start -->
       <section id="contact">
         <div class="container">
           <h2>
-            <i class="fa-solid fa-headset"></i>Get In <span class="text-primary">Touch</span>
+            <i class="fa-solid fa-headset"></i>
+            <span data-i18n="contact_title_1">Get In</span>
+            <span class="text-primary" data-i18n="contact_title_2">Touch</span>
           </h2>
           <div class="row">
-            <img src="img/contact.png" alt="Get In Touch">
-            <form action="https://formsubmit.co/aminemegrous02@gmail.com" method="POST">
-              <input type="text" name="name" id="Name" placeholder="Name" required>
-              <input type="email" name="Email" id="Email" placeholder="Email" required>
-              <textarea name="Message" id="Message" cols="30" rows="10" placeholder="Message"></textarea>
-              <button type="submit" class="btn-primary">Submit</button>
+            <img src="img/contact.png" alt="Get In Touch" />
+            <form
+              action="https://formsubmit.co/aminemegrous02@gmail.com"
+              method="POST"
+            >
+              <input
+                type="text"
+                name="name"
+                id="name"
+                placeholder="Name"
+                data-i18n-placeholder="form_name_ph"
+                required
+              />
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Email"
+                data-i18n-placeholder="form_email_ph"
+                required
+              />
+              <textarea
+                name="message"
+                id="message"
+                cols="30"
+                rows="10"
+                placeholder="Message"
+                data-i18n-placeholder="form_msg_ph"
+                required
+              ></textarea>
+              <button type="submit" class="btn-primary" data-i18n="form_submit">
+                Submit
+              </button>
             </form>
           </div>
         </div>
       </section>
-      <!--contact end-->
+      <!-- Contact end -->
     </main>
-    <!--footer start -->
+
+    <!-- Footer start -->
     <footer id="footer">
-      <p>&copy; 2026 | all rights reserved</p>
+      <p data-i18n="footer_copy">&copy; 2026 | All rights reserved</p>
     </footer>
-    <!--footer end -->
+    <!-- Footer end -->
+
+    <!-- Language & Intro Animation Script -->
+    <script>
+      const translations = {
+        en: {
+          page_title: "Amine Megrous",
+          logo: "Mohamed Amine Megrous",
+          nav_home: "Home",
+          nav_about: "About",
+          nav_services: "Services",
+          nav_portfolio: "Portfolio",
+          nav_contact: "Contact",
+          lang_btn_text: "العربية",
+          hero_greeting: "Hi There, I'm",
+          hero_name: "Mohamed Amine Megrous",
+          hero_title: "Frontend Web Developer",
+          hero_btn: "About Me",
+          about_heading: "About Me",
+          about_intro_1: "I'm",
+          about_intro_name: "Mohamed Amine Megrous,",
+          about_intro_2: "a web developer",
+          about_p1:
+            "I'm a web designer and developer focused on creating responsive websites for businesses. I help brands build an online presence with clear layouts, visuals, and user-friendly pages. I enjoy turning ideas into websites that showcase services, connect with customers, and support growth.",
+          about_p2:
+            "I enjoy building websites from idea to design, balancing style with functionality. My goal is to present services, reflect each client's brand, and work smoothly across devices. I focus on details and a great experience for every visitor.",
+          about_age_label: "Age:",
+          about_email_label: "Email:",
+          about_place_label: "Place:",
+          about_place_val: "Chlef - Algeria",
+          skills_title_1: "Skills &",
+          skills_title_2: "Abilities",
+          services_title_1: "My",
+          services_title_2: "Services",
+          srv1_title: "Web Development",
+          srv1_desc:
+            "I can build a website by using HTML, CSS, and JavaScript.",
+          srv2_title: "Responsive Design",
+          srv2_desc:
+            "Your website will be 100% responsive for all devices: Tablets and Smartphones.",
+          srv3_title: "Creative Design",
+          srv3_desc:
+            "I can edit your current website by adding new content to make it much better.",
+          srv4_title: "Web Ideas",
+          srv4_desc:
+            "I can turn your ideas into real projects with high quality.",
+          srv5_title: "Retouch",
+          srv5_desc:
+            "I can help you by redesigning your current website to look much better.",
+          srv6_title: "Support",
+          srv6_desc:
+            "Support is available if you want to make any changes to your website after delivering it.",
+          portfolio_title_1: "My",
+          portfolio_title_2: "Portfolio",
+          port1_title: "Lazina Dz Store",
+          port2_title: "Avatar Landing Page",
+          port3_title: "Adidas Running Shoes",
+          port4_title: "Responsive Dashboard",
+          port5_title: "PEPSI Landing Page",
+          port6_title: "Alimentation Manage",
+          visit_website: "Visit Website",
+          coming_soon: "Coming Soon",
+          contact_title_1: "Get In",
+          contact_title_2: "Touch",
+          form_name_ph: "Name",
+          form_email_ph: "Email",
+          form_msg_ph: "Message",
+          form_submit: "Submit",
+          footer_copy: "© 2026 | All rights reserved",
+        },
+        ar: {
+          page_title: "محمد أمين مقروس",
+          logo: "محمد أمين مقروس",
+          nav_home: "الرئيسية",
+          nav_about: "عني",
+          nav_services: "الخدمات",
+          nav_portfolio: "الأعمال",
+          nav_contact: "تواصل معي",
+          lang_btn_text: "English",
+          hero_greeting: "مرحباً بك، أنا",
+          hero_name: "محمد أمين مقروس",
+          hero_title: "مطور واجهات أمامية (Frontend)",
+          hero_btn: "تعرف عليّ",
+          about_heading: "عني",
+          about_intro_1: "أنا",
+          about_intro_name: "محمد أمين مقروس،",
+          about_intro_2: "مطور مواقع ويب",
+          about_p1:
+            "أنا مصمم ومطور مواقع ويب أركز على إنشاء مواقع متجاوبة للأعمال والشركات. أساعد العلامات التجارية على بناء حضور رقمي قوي بتصاميم واضحة وجذابة وسهلة الاستخدام، وأستمتع بتحويل الأفكار إلى مواقع تعرض الخدمات وتدعم نمو المشاريع.",
+          about_p2:
+            "أحرص على بناء المواقع من الفكرة وحتى التصميم النهائي مع الموازنة بين الجمالية والأداء العملي. هدفي هو إبراز هوية كل عميل وتقديم تجربة سلسة ومتميزة لكل زائر على جميع الأجهزة.",
+          about_age_label: "العمر:",
+          about_email_label: "البريد الإلكتروني:",
+          about_place_label: "الموقع:",
+          about_place_val: "الشلف - الجزائر",
+          skills_title_1: "المهارات",
+          skills_title_2: "والقدرات",
+          services_title_1: "خدماتي",
+          services_title_2: "الاحترافية",
+          srv1_title: "تطوير المواقع",
+          srv1_desc:
+            "يمكنني بناء مواقع ويب متكاملة باستخدام HTML وCSS وJavaScript.",
+          srv2_title: "التصميم المتجاوب",
+          srv2_desc:
+            "سيكون موقعك متجاوباً بنسبة 100% مع جميع الشاشات والأجهزة اللوحية والهواتف الذكية.",
+          srv3_title: "التصميم الإبداعي",
+          srv3_desc:
+            "يمكنني تطوير موقعك الحالي وإضافة محتوى ولمسات إبداعية لجعله أفضل بكثير.",
+          srv4_title: "أفكار ويب",
+          srv4_desc:
+            "يمكنني تحويل أفكارك إلى مشاريع حقيقية على أرض الواقع بجودة عالية.",
+          srv5_title: "إعادة التصميم",
+          srv5_desc:
+            "أساعدك في إعادة تصميم واجهة موقعك الحالي ليبدو أكثر حداثة وجاذبية.",
+          srv6_title: "الدعم الفني",
+          srv6_desc:
+            "الدعم الفني متاح دائماً لإجراء أي تعديلات أو تحديثات على موقعك بعد التسليم.",
+          portfolio_title_1: "معرض",
+          portfolio_title_2: "الأعمال",
+          port1_title: "متجر Lazina Dz",
+          port2_title: "صفحة هبوط Avatar",
+          port3_title: "صفحة هبوط أحذية Adidas",
+          port4_title: "لوحة تحكم متجاوبة",
+          port5_title: "صفحة هبوط PEPSI",
+          port6_title: "نظام إدارة التغذية",
+          visit_website: "زيارة الموقع",
+          coming_soon: "قريباً",
+          contact_title_1: "تواصل",
+          contact_title_2: "معي",
+          form_name_ph: "الاسم",
+          form_email_ph: "البريد الإلكتروني",
+          form_msg_ph: "رسالتك",
+          form_submit: "إرسال",
+          footer_copy: "© 2026 | جميع الحقوق محفوظة",
+        },
+      };
+
+      const langToggleBtn = document.getElementById("lang-toggle");
+      let currentLang = localStorage.getItem("portfolio_lang") || "en";
+
+      function applyLanguage(lang) {
+        const dict = translations[lang] || translations.en;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        document.title = dict.page_title;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-placeholder");
+          if (dict[key]) {
+            el.setAttribute("placeholder", dict[key]);
+          }
+        });
+
+        localStorage.setItem("portfolio_lang", lang);
+      }
+
+      langToggleBtn.addEventListener("click", () => {
+        currentLang = currentLang === "en" ? "ar" : "en";
+        applyLanguage(currentLang);
+      });
+
+      applyLanguage(currentLang);
+
+      // Intro Preloader Typing Animation
+      function runIntroAnimation() {
+        const introLoader = document.getElementById("intro-loader");
+        const introName = document.getElementById("intro-name");
+        const introDot = document.querySelector(".intro-dot");
+        const fullName =
+          currentLang === "ar" ? "محمد أمين مقروس" : "Mohamed Amine Megrous";
+
+        let index = 0;
+        const typingInterval = setInterval(() => {
+          index++;
+          introName.textContent = fullName.slice(0, index);
+
+          if (index >= fullName.length) {
+            clearInterval(typingInterval);
+            introDot.classList.add("visible");
+
+            setTimeout(() => {
+              introLoader.classList.add("hide");
+              document.body.classList.remove("no-scroll");
+            }, 450);
+          }
+        }, 70);
+      }
+
+      window.addEventListener("DOMContentLoaded", runIntroAnimation);
+    </script>
   </body>
 </html>
